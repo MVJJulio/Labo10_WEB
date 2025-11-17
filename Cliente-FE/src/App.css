@@ -1,0 +1,161 @@
+/* --- Variables de Color --- */
+:root {
+  --color-primary: #007bff; /* Azul corporativo */
+  --color-secondary: #6c757d; /* Gris suave */
+  --color-success: #28a745; /* Verde para éxito */
+  --color-error: #dc3545; /* Rojo para errores */
+  --color-bg: #f8f9fa; /* Fondo de la página */
+  --color-surface: #ffffff; /* Fondo de contenedores */
+  --color-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Estilos Generales y Tipografía --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: #212529;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+  background: var(--color-surface);
+  border-radius: 12px;
+  box-shadow: var(--color-shadow);
+}
+
+h2 {
+  color: var(--color-primary);
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* --- Barra de Navegación --- */
+.nav-menu {
+  background-color: var(--color-primary);
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 0 5px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.nav-menu a:hover {
+  background-color: #0056b3;
+}
+
+/* --- Estilos de Tablas (data-table) --- */
+.data-table {
+  width: 100%;
+  border-collapse: separate; /* Permite border-radius en td/th */
+  border-spacing: 0;
+  margin-top: 25px;
+  overflow: hidden; /* Asegura que el borde superior se vea bien */
+}
+
+.data-table th, .data-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.data-table th {
+  background-color: var(--color-primary);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+/* Bordes para esquinas redondeadas en la cabecera */
+.data-table th:first-child { border-top-left-radius: 8px; }
+.data-table th:last-child { border-top-right-radius: 8px; }
+
+.data-table tr:hover {
+  background-color: #e9ecef;
+}
+
+/* --- Estilos de Formularios (Form/Search) --- */
+.form, .search-form {
+  padding: 20px;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  border-color: var(--color-primary);
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Botones */
+button {
+  background-color: var(--color-success);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+/* --- Mensajes de Feedback --- */
+.error, .success {
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.error {
+  color: var(--color-error);
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
+
+.success {
+  color: #155724;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
